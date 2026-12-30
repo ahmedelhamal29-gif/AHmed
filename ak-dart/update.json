@@ -1,8 +1,8 @@
 {
-  "build": 259,
-  "versionName": "2.0.1",
-  "url": "https://github.com/ahmedelhamal29-gif/AHmed/releases/download/ak-dart-259/AK.apk",
-  "sha256": "5b0bb41f8b436a8418abbde22945ec1365a416d6d16aaf442f699b964d26250b",
-  "size": 81871730,
-  "notes": "AK Dart build 259 - تعديلات الليلة"
+  "build": 260,
+  "versionName": "2.0.2",
+  "url": "https://github.com/ahmedelhamal29-gif/AHmed/releases/download/ak-dart-260/AK.apk",
+  "sha256": "d389f149c3c1428407cc63daddf1f01dd016193cfab89ca73067a07aae2ff620",
+  "size": 82379718,
+  "notes": "AK Dart build 260 - فجوات الـindex وتعلّم أولى وتانية إعدادي"
 }
