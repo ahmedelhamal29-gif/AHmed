@@ -1,8 +1,8 @@
 {
-  "build": 260,
-  "versionName": "2.0.2",
-  "url": "https://github.com/ahmedelhamal29-gif/AHmed/releases/download/ak-dart-260/AK.apk",
-  "sha256": "d389f149c3c1428407cc63daddf1f01dd016193cfab89ca73067a07aae2ff620",
-  "size": 82379718,
-  "notes": "AK Dart build 260 - فجوات الـindex وتعلّم أولى وتانية إعدادي"
+  "build": 261,
+  "versionName": "2.0.3",
+  "url": "https://github.com/ahmedelhamal29-gif/AHmed/releases/download/ak-dart-261/AK.apk",
+  "sha256": "8b5798504bd3298acc4d7a7998b913e4b26e1af02d1093e41d779c4c876113e5",
+  "size": 82380006,
+  "notes": "AK Dart build 261 - سيناريوهات يد صغيرة للتجربة وديمو الطالب والمعلم"
 }
