@@ -1,0 +1,22 @@
+name: publish-ak-dart
+on:
+  push:
+    paths: ['ak-dart/parts/**', '.github/workflows/publish-ak.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble APK
+        run: |
+          cat ak-dart/parts/part-* > AK.apk
+          ls -lh AK.apk
+          echo "5b0bb41f8b436a8418abbde22945ec1365a416d6d16aaf442f699b964d26250b  AK.apk" | sha256sum -c -
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create ak-dart-259 AK.apk --title "AK Dart 259" --notes "قناة تحديث تطبيق Dart" || gh release upload ak-dart-259 AK.apk --clobber
