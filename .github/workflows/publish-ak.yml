@@ -14,9 +14,9 @@ jobs:
         run: |
           cat ak-dart/parts/part-* > AK.apk
           ls -lh AK.apk
-          echo "8b5798504bd3298acc4d7a7998b913e4b26e1af02d1093e41d779c4c876113e5  AK.apk" | sha256sum -c -
+          echo "c482c5f23a6b45a6fe5166757fbe499bac72e38a33b45935a89d8a86249c4681  AK.apk" | sha256sum -c -
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create ak-dart-261 AK.apk --title "AK Dart 261" --notes "يد الستارة سيناريوهات صغيرة وديمو تسجيل الدخول" || gh release upload ak-dart-261 AK.apk --clobber
+          gh release create ak-dart-263 AK.apk --title "AK Dart 263" --notes "يد أصلية وترس منظم وشهادات أكبر" || gh release upload ak-dart-263 AK.apk --clobber
