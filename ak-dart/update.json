@@ -1,8 +1,8 @@
 {
-  "build": 264,
-  "versionName": "2.0.6",
-  "url": "https://github.com/ahmedelhamal29-gif/AHmed/releases/download/ak-dart-264/AK.apk",
-  "sha256": "db8d0a8c55ee4f9004e7d0feca00fd6f08340f6f64b0a7d337a6df25ddea7344",
-  "size": 82609906,
-  "notes": "AK Dart build 264 - يد فوق في حتة السحب بترتيب الإندكس، كروت مرحلة وأسماء، جدول سطر واحد، شهادات من غير تداخل"
+  "build": 265,
+  "versionName": "2.0.7",
+  "url": "https://github.com/ahmedelhamal29-gif/AHmed/releases/download/ak-dart-265/AK.apk",
+  "sha256": "3cfeec706891306044628bb702cd0b2a483318161bc05c03c73f797f887b9b95",
+  "size": 82659337,
+  "notes": "AK Dart build 265 - يد بترتيب السيناريوهات واسم يختفي تدريجيا، واجبات واختبارات منفصلة، بنك أسئلة مكان الحساب الذهني وتحديث موارد داخل البنك"
 }
