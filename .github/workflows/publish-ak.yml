@@ -14,9 +14,9 @@ jobs:
         run: |
           cat ak-dart/parts/part-* > AK.apk
           ls -lh AK.apk
-          echo "3cfeec706891306044628bb702cd0b2a483318161bc05c03c73f797f887b9b95  AK.apk" | sha256sum -c -
+          echo "265ba51d1b1e0654abf8a627c20af08d7872878ff3943d6a4c04ed48a60debfc  AK.apk" | sha256sum -c -
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create ak-dart-265 AK.apk --title "AK Dart 265" --notes "يد بترتيب السيناريوهات وواجبات واختبارات منفصلة وبنك أسئلة وتحديث موارد" || gh release upload ak-dart-265 AK.apk --clobber
+          gh release create ak-dart-267 AK.apk --title "AK Dart 267" --notes "قبل تحديث الشكل: بنك أسئلة المعلم بالصفوف والترم، دايرة الرسائل في الزاوية بلون التطبيق، اليد منفصلة موارد في الخلفية ومن غير تعليق، شهادات الطالب شهادتين بس" || gh release upload ak-dart-267 AK.apk --clobber
