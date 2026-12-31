@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "size": 1354213,
+  "sha256": "b17caa04119e7d736b1a016a24131fbdd59497b296f8c63adcf9a9b169890222",
+  "parts": [
+    {
+      "file": "part-01.bin",
+      "size": 98304,
+      "sha256": "0d23760cd4d325f4f8a9737f42baaaf275d752ca6f5863920b8bbad5ca2e4340"
+    },
+    {
+      "file": "part-02.bin",
+      "size": 98304,
+      "sha256": "1d0a37eff4b5a6249b206e2ec2fc970a9913007c1518873b52d6674b17367cf8"
+    },
+    {
+      "file": "part-03.bin",
+      "size": 98304,
+      "sha256": "e4f927776e09f1894db6f095e9559a53b2c753333d0ba618fc9410b96c23a4a5"
+    },
+    {
+      "file": "part-04.bin",
+      "size": 98304,
+      "sha256": "9eddc0c55f56500ffff6fc74692b0a64c050443607e2d6857b04044e3bd16a64"
+    },
+    {
+      "file": "part-05.bin",
+      "size": 98304,
+      "sha256": "a8a7c718e282f185c4628a03879e091f0ce6b0ef73d85d34af9665b9494165bb"
+    },
+    {
+      "file": "part-06.bin",
+      "size": 98304,
+      "sha256": "771d0d7e9f2f7a2f43aab4b5658743fb8d2f7f7d74a942a3c6164fa5457452ea"
+    },
+    {
+      "file": "part-07.bin",
+      "size": 98304,
+      "sha256": "d4ca2f6bf9415a32907991d546ff1cf7f031eca15636ba3597d8c6f7265d8125"
+    },
+    {
+      "file": "part-08.bin",
+      "size": 98304,
+      "sha256": "df5e9ce244e2e6699f412a0e0daf16acb0284567d898ccd3d7065b2cfc61b22b"
+    },
+    {
+      "file": "part-09.bin",
+      "size": 98304,
+      "sha256": "3b34c665f78ab43f05f50f7415c556beb87c9924c5ecc6137bccb0edcc1b5616"
+    },
+    {
+      "file": "part-10.bin",
+      "size": 98304,
+      "sha256": "8d3edb489c14131f05a8e4ff8669b669c48bf078573fe86652d71ff2e928c870"
+    },
+    {
+      "file": "part-11.bin",
+      "size": 98304,
+      "sha256": "34928db34af89b47484396c4cbac831ae02f5b6cd618742884cc1f1ac7fd9138"
+    },
+    {
+      "file": "part-12.bin",
+      "size": 98304,
+      "sha256": "5203a917306879a73d09358923ed0759511dce71ee83832c0e9bbbb2b847fc15"
+    },
+    {
+      "file": "part-13.bin",
+      "size": 98304,
+      "sha256": "8f31a385d83e048f00344c290fc67c2ea439f199d87acb2fa123b31b31c0a856"
+    },
+    {
+      "file": "part-14.bin",
+      "size": 76261,
+      "sha256": "aeec2542658d35c76409cfcd1cbb08473a08d6da03f4c677c00cbb1be2de90ed"
+    }
+  ]
+}
