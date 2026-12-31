@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "size": 16497953,
+ "sha256": "af31b9bb38f455bb0c519bf2a5fec79a9127b4e1f993f54a98eacd1cde30a281",
+ "parts": [
+  {
+   "file": "studio.part00",
+   "size": 2097152,
+   "sha256": "3050dc8bcfcd920ec3df704ce874271eab490ca426e0000eaa77fa0b85125306"
+  },
+  {
+   "file": "studio.part01",
+   "size": 2097152,
+   "sha256": "a585f49e13aefd0a68ad6a57e8b9ee0f7eb12d229cb559a0bbb1c10fa9960b22"
+  },
+  {
+   "file": "studio.part02",
+   "size": 2097152,
+   "sha256": "ab949ca275f51390645b0c53c85022844d8b1fc153f260b0dacb132b68e4f787"
+  },
+  {
+   "file": "studio.part03",
+   "size": 2097152,
+   "sha256": "10f5ffedf61850d1fb6cde3a9c60d5c8f931df18f16812232f988766d4dc6b1d"
+  },
+  {
+   "file": "studio.part04",
+   "size": 2097152,
+   "sha256": "f2372b0021e60d4a4f7c4eb7791f9bf2cba20c9eeb5f9f855657366d0aede208"
+  },
+  {
+   "file": "studio.part05",
+   "size": 2097152,
+   "sha256": "c55f3bf3830e6a75af487b8a81d380d2c82d8ec0ef91655360c406417bc0aeca"
+  },
+  {
+   "file": "studio.part06",
+   "size": 2097152,
+   "sha256": "4ada69b03bd0dc14af26f33fb88a451694e32f95e499e06332e6523966bb5697"
+  },
+  {
+   "file": "studio.part07",
+   "size": 1817889,
+   "sha256": "d24a057ba5fb9b2e64ca5a92a8cb1d913db0754337c46e962ce5c3ebff10cc72"
+  }
+ ]
+}
