@@ -1,8 +1,8 @@
 {
-  "build": 263,
-  "versionName": "2.0.5",
-  "url": "https://github.com/ahmedelhamal29-gif/AHmed/releases/download/ak-dart-263/AK.apk",
-  "sha256": "c482c5f23a6b45a6fe5166757fbe499bac72e38a33b45935a89d8a86249c4681",
-  "size": 82609834,
-  "notes": "AK Dart build 263 - يد أصلية وترس منظم وشهادات أكبر وكارت بصورة المعلم"
+  "build": 264,
+  "versionName": "2.0.6",
+  "url": "https://github.com/ahmedelhamal29-gif/AHmed/releases/download/ak-dart-264/AK.apk",
+  "sha256": "db8d0a8c55ee4f9004e7d0feca00fd6f08340f6f64b0a7d337a6df25ddea7344",
+  "size": 82609906,
+  "notes": "AK Dart build 264 - يد فوق في حتة السحب بترتيب الإندكس، كروت مرحلة وأسماء، جدول سطر واحد، شهادات من غير تداخل"
 }
