@@ -14,9 +14,9 @@ jobs:
         run: |
           cat ak-dart/parts/part-* > AK.apk
           ls -lh AK.apk
-          echo "7905241ffc739c87335c44b4cb70d4c5ceee62ec10ccaea944e20c675711ceaa  AK.apk" | sha256sum -c -
+          echo "e1b2072f3f8f26549c697253b75fe1ae7ff40d54f68f425bd203074a8517e884  AK.apk" | sha256sum -c -
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create ak-dart-273 AK.apk --title "AK Dart 273" --notes "273: تخفيف دقة رسم اليد 1.5 لأداء أخف، مع نبضة منع القطع" || gh release upload ak-dart-273 AK.apk --clobber
+          gh release create ak-dart-274 AK.apk --title "AK Dart 274" --notes "274: شريط تحميل فوق لحد ما اليد تجهز، مع نبضة منع القطع" || gh release upload ak-dart-274 AK.apk --clobber
