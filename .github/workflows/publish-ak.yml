@@ -14,9 +14,9 @@ jobs:
         run: |
           cat ak-dart/parts/part-* > AK.apk
           ls -lh AK.apk
-          echo "1cbe8787a0b92113d3ffc32f1454ea2002d76eb6de0a3d88f910b008ae1fcd5d  AK.apk" | sha256sum -c -
+          echo "755f2bbd4dbc607f2d29d03e9909f8c9580596eaeb96a884c00315ff667bac35  AK.apk" | sha256sum -c -
       - name: Publish release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create ak-dart-268 AK.apk --title "AK Dart 268" --notes "الرفعة الأولى: شكل tasmeem على كل الشاشات بألوان صريحة، دايرة العدد في الزاوية، رعشة صورة البروفايل، طية قماش اليد، وتصميم رئيسية الطالب المدمج من ملف أحمد" || gh release upload ak-dart-268 AK.apk --clobber
+          gh release create ak-dart-269 AK.apk --title "AK Dart 269" --notes "269: اليد جوه التطبيق، استوديو الشهادات مفصول وينزل موارد أول مرة، ألوان صريحة وخط متوسط وخلفية رياضيات" || gh release upload ak-dart-269 AK.apk --clobber
