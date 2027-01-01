@@ -14,9 +14,9 @@ jobs:
         run: |
           cat ak-dart/parts/part-* > AK.apk
           ls -lh AK.apk
-          echo "ebda997f2b5b4b635796c6f0b0e42f77c5b59071ebebe4b5e294e39a16ef31b6  AK.apk" | sha256sum -c -
+          echo "4b0a401e97cc615fef3977983153c18d5941b7022335cd6f2863331fc3672cf9  AK.apk" | sha256sum -c -
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create ak-dart-270 AK.apk --title "AK Dart 270" --notes "270: ثيمات نهاري وليلي لكل سمة، سيناريوهات اليد الكبيرة من غير قطع، دايرة الرقم في آخر الزاوية، ظلال أوضح" || gh release upload ak-dart-270 AK.apk --clobber
+          gh release create ak-dart-271 AK.apk --title "AK Dart 271" --notes "271: تصليح اليد، سحبة المشاهد الصغيرة زي العادي واليد الكبيرة تدخل من الجنب، خلفية بلون الهيدر" || gh release upload ak-dart-271 AK.apk --clobber
