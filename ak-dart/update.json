@@ -1,8 +1,8 @@
 {
-  "build": 271,
-  "versionName": "2.0.13",
-  "url": "https://github.com/ahmedelhamal29-gif/AHmed/releases/download/ak-dart-271/AK.apk",
-  "sha256": "4b0a401e97cc615fef3977983153c18d5941b7022335cd6f2863331fc3672cf9",
-  "size": 71043633,
-  "notes": "271: تصليح اليد، سحبة المشاهد الصغيرة زي العادي واليد الكبيرة تدخل من الجنب، خلفية بلون الهيدر"
+  "build": 272,
+  "versionName": "2.0.14",
+  "url": "https://github.com/ahmedelhamal29-gif/AHmed/releases/download/ak-dart-272/AK.apk",
+  "sha256": "8d14fd6eb439be026a3bab6c7d48dab3f6b0c00271a4cae23f30f5e228b84a91",
+  "size": 71043629,
+  "notes": "272: تصليح اليد، المشاهد الصغيرة تظهر على طول ومن غير خلفية ورا اليد، مع نبضة منع القطع"
 }
