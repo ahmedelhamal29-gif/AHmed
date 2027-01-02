@@ -14,9 +14,9 @@ jobs:
         run: |
           cat ak-dart/parts/part-* > AK.apk
           ls -lh AK.apk
-          echo "2b8735852decfc02312f439c42724787a9f63fb7749a3c620362d3e4e1ba452f  AK.apk" | sha256sum -c -
+          echo "7b13094679531665225ea1ed81b489d1410a29406af09423eccefbf93bd5a682  AK.apk" | sha256sum -c -
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create ak-dart-277 AK.apk --title "AK Dart 277" --notes "277: قماشة اليد بخط زمني واحد وحركة أنعم، مع نبضة منع القطع" || gh release upload ak-dart-277 AK.apk --clobber
+          gh release create ak-dart-278 AK.apk --title "AK Dart 278" --notes "278: تجربة اليد Flutter مرحلة 1 في التطبيق" || gh release upload ak-dart-278 AK.apk --clobber
