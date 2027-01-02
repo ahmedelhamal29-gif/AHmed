@@ -14,9 +14,9 @@ jobs:
         run: |
           cat ak-dart/parts/part-* > AK.apk
           ls -lh AK.apk
-          echo "3e6622dae7e7b457f4ae8bf11b00fc57e862ac7c28536c0214be048e83593aec  AK.apk" | sha256sum -c -
+          echo "c69ebef2f8d9a964ddd9f854af4eba81b83a1acac69201c5b9072e80578996d5  AK.apk" | sha256sum -c -
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create ak-dart-279 AK.apk --title "AK Dart 279" --notes "279: يد Flutter في الشاشة الرئيسية للمدرس والطالب، واليد القديمة احتياطي" || gh release upload ak-dart-279 AK.apk --clobber
+          gh release create ak-dart-282 AK.apk --title "AK Dart 282" --notes "282: يد Flutter والمشاهد الصغيرة ثلاثية الأبعاد في النسخة العادية" || gh release upload ak-dart-282 AK.apk --clobber
